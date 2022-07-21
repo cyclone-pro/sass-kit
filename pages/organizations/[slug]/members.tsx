@@ -3,9 +3,13 @@ import type { GetServerSidePropsContext } from "next";
 import React from "react";
 import { Button } from "react-daisyui";
 
-import { InviteMember, InvitationsList, MembersList } from "@components/ui";
-import { inferSSRProps } from "@lib/inferSSRProps";
-import { availableRoles } from "@lib/roles";
+import {
+  InviteMember,
+  InvitationsList,
+  MembersList,
+} from "@/components/interfaces/Member";
+import { inferSSRProps } from "@/lib/inferSSRProps";
+import { availableRoles } from "@/lib/roles";
 import tenants from "models/tenants";
 
 const Members: NextPageWithLayout<inferSSRProps<typeof getServerSideProps>> = ({
