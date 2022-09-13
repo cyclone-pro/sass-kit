@@ -3,7 +3,7 @@ import type { GetServerSidePropsContext } from "next";
 import React from "react";
 import { Button } from "react-daisyui";
 
-import { TeamsList, CreateTeam, TeamTab } from "@/components/interfaces/Team";
+import { TeamTab } from "@/components/interfaces/Team";
 import { inferSSRProps } from "@/lib/inferSSRProps";
 import tenants from "models/tenants";
 import teams from "models/teams";
