@@ -39,15 +39,13 @@ const CreateTeam = ({
         toast.success("Invitation sent!");
       }
 
-      // mutateInvitation();
-
       setVisible(false);
     },
   });
 
   return (
     <Modal open={visible}>
-      <form onSubmit={formik.submitForm} method="POST">
+      <form onSubmit={formik.handleSubmit} method="POST">
         <Modal.Header className="font-bold">Create Team</Modal.Header>
         <Modal.Body>
           <div className="mt-2 flex flex-col space-y-4">
